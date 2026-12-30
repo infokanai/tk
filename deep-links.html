@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open WhatsApp or Instagram</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+      }
+
+      main {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main></main>
+
+    <script>
+      const whatsappAppUrl = "whatsapp://";
+      const instagramAppUrl = "instagram://";
+      const instagramWebFallback =
+        "https://www.instagram.com/reels/search/?q=tom%20and%20jerry";
+
+      window.location.href = whatsappAppUrl;
+
+      window.setTimeout(() => {
+        window.location.href = instagramAppUrl;
+
+        window.setTimeout(() => {
+          window.location.href = instagramWebFallback;
+        }, 900);
+      }, 1800);
+    </script>
+  </body>
+</html>
