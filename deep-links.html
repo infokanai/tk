@@ -27,14 +27,19 @@
     <main></main>
 
     <script>
+      const instagramSearchUrl = "instagram://search";
+      const facebookAppUrl = "fb://";
       const whatsappAppUrl = "whatsapp://";
-      const instagramAppUrl = "instagram://";
 
-      window.location.href = whatsappAppUrl;
+      window.location.href = instagramSearchUrl;
 
       window.setTimeout(() => {
-        window.location.href = instagramAppUrl;
+        window.location.href = facebookAppUrl;
       }, 1800);
+
+      window.setTimeout(() => {
+        window.location.href = whatsappAppUrl;
+      }, 3600);
     </script>
   </body>
 </html>
