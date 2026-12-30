@@ -3,7 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Open WhatsApp or Instagram</title>
     <style>
       * {
         box-sizing: border-box;
@@ -30,17 +29,11 @@
     <script>
       const whatsappAppUrl = "whatsapp://";
       const instagramAppUrl = "instagram://";
-      const instagramWebFallback =
-        "https://www.instagram.com/reels/search/?q=tom%20and%20jerry";
 
       window.location.href = whatsappAppUrl;
 
       window.setTimeout(() => {
         window.location.href = instagramAppUrl;
-
-        window.setTimeout(() => {
-          window.location.href = instagramWebFallback;
-        }, 900);
       }, 1800);
     </script>
   </body>
